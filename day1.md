@@ -14,6 +14,8 @@
 
 ### 5. Dependency Injection (DI)
 
+### 6. Bean Lifecycle
+
 ---
 
 ## Quick Checklist
@@ -22,3 +24,4 @@
 - [x] Auto-Configuration
 - [x] Inversion of Control (IoC)
 - [x] Dependency Injection (DI)
+- [x] Bean Lifecycle
